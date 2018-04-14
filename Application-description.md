@@ -11,10 +11,11 @@
 * also I welcome any improvement idea
 
 ## Is there any support
-* no, I dot provide guaranteed technical support, you can report any issue here on GitHub
+* no, I dont provide guaranteed technical support, you can report any issue here on GitHub
 
 ## What Cisco UCCX is supported:
 * I have tested Cisco UCCX 10 and Cisco UCCX 11
 * If you test it on other version, please share with me the experience
+* Cisco UCCE/PCCE platform are not supported
 
 
