@@ -19,7 +19,17 @@
 
 5. Open Finnesse administration portal. Under supervisor section, paste following xml paragraph:
  
-      -
+      `<tab>
+                <id>skillManager</id>
+                <label>skillManager</label>
+                <columns>
+                    <column>
+                        <gadgets>
+                            <gadget>/3rdpartygadget/files/mkaska-skillmanager/SkillManager.xml</gadget>
+                        </gadgets>
+                    </column>
+                </columns>
+            </tab>`
 
 
 
