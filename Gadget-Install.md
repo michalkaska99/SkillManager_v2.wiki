@@ -19,9 +19,9 @@
 
 5. Open Finnesse administration portal. Under supervisor section, paste following xml paragraph:
  
-      `<tab>`
-                `<id>skillManager</id>`
-                <label>skillManager</label>
+      `<tab>
+         <id>skillManager</id>
+         <label>skillManager</label>
                 <columns>
                     <column>
                         <gadgets>
