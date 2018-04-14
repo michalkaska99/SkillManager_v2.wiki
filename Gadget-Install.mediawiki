@@ -4,6 +4,7 @@
       - bootstrap.min.css
       - jspopper.min.js
       - jsbootstrap.min.js
+      - You can also use an online verison of bootstrap libraries. In this case, you have to edit file SkillManager apropriately
 
 2. Get external libraries from https://github.com/daneden/animate.css
       - animate.min.css
@@ -16,11 +17,11 @@
       - config.js
       - animate.min.css
 
-4. Upload bootstrap css file to UCCX SFTP 3rdpartygadget repository:
+4. Upload bootstrap css file to UCCX SFTP 3rdpartygadget repository, if you did not decide to use on line version. In Case you can use on-line version, you have to edit SkillManager.xml file appropriately.
       - SkillManager/bs/css/bootstrap.min.css
-      - skillManager/bs/jspopper.min.js
-      - skillManager/bs/jsbootstrap.min.js
-      
+      - SkillManager/bs/js/popper.min.js
+      - SkillManager/bs/js/bootstrap.min.js
+
 5. Edit config.js file 
       finesse.gadget.skillManager.appserver = {
           ip: "xx.xx.xx.xx",
